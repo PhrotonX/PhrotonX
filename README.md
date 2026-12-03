@@ -18,7 +18,7 @@ Here are some ideas to get you started:
 **I'm Currently working on:**
 | **Project Name** | **Description** | **Tech Stack** |
 | - | - | - |
-| ??? | Redacted for privacy | ASP.NET Core + Solidity |
+| MartinLabs Point of Sales System | - | WPF |
 
 **Frameworks**
 
